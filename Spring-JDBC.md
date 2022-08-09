@@ -28,3 +28,16 @@
 		<property name="dataSource" ref="dataSource"/>
 	</bean>
 ```
+
+## Create records in database
+1. Create table ride in mysql workbench
+```sql
+CREATE TABLE `ride_tracker`.`ride` (
+  `id` INT NOT NULL,
+  `name` VARCHAR(100) NOT NULL,
+  `duration` INT NOT NULL,
+  PRIMARY KEY (`id`));
+
+```
+
+![image](https://user-images.githubusercontent.com/94923421/183648115-52e4eb36-8c05-4206-b5b2-e653bd3dd132.png)
