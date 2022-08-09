@@ -1,7 +1,21 @@
 ## Beginning Steps
-1. Clone https://github.com/bh5k/ride_tracker.git
-2. Create ride_tracker schema in mysql workbench
-3. Add following code in /ride_tracker/src/main/resources/jdbc-config.xml
+1. Clone https://github.com/bh5k/ride_tracker.git and open in Eclipse
+2. Add following dependencies. (spring jdbc verion depends on the project cloned)
+```xml
+                <dependency>
+			<groupId>org.springframework</groupId>
+			<artifactId>spring-jdbc</artifactId>
+			<version>4.3.6.RELEASE</version>
+		</dependency>
+
+		<dependency>
+			<groupId>mysql</groupId>
+			<artifactId>mysql-connector-java</artifactId>
+			<version>6.0.5</version>
+		</dependency>
+```
+3. Create ride_tracker schema in mysql workbench
+4. Add following code in /ride_tracker/src/main/resources/jdbc-config.xml
 ```xml
 	<bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
