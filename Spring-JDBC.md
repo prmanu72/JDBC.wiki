@@ -1,1 +1,1 @@
-erd
+Course
