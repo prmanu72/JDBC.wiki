@@ -1,3 +1,4 @@
+## Beginning Steps
 1. Clone https://github.com/bh5k/ride_tracker.git
 2. Create ride_tracker schema in mysql workbench
 3. Add following code in /ride_tracker/src/main/resources/jdbc-config.xml
