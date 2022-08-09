@@ -29,6 +29,9 @@
 	</bean>
 ```
 
+5. Download tomcat server v10
+
+
 ## Create records in database
 1. Create table ride in mysql workbench
 ```sql
@@ -41,3 +44,25 @@ CREATE TABLE `ride_tracker`.`ride` (
 ```
 
 ![image](https://user-images.githubusercontent.com/94923421/183648115-52e4eb36-8c05-4206-b5b2-e653bd3dd132.png)
+
+2. Put following coode in /ride_tracker/src/test/java/com/pluralsight/controller/RestControllerTest.java
+```java
+@Test(timeout=3000)
+	public void testCreateRide() {
+		RestTemplate restTemplate = new RestTemplate();
+		
+		Ride ride = new Ride();
+		ride.setName("Gaara ride");
+		ride.setDuration(35);
+		
+		restTemplate.put("http://localhost:8080/ride_tracker/ride", ride);
+	}
+```
+
+3. Put in /ride_tracker/src/main/java/com/pluralsight/controller/RideController.java
+```java
+@RequestMapping(value = "/ride", method = RequestMethod.PUT)
+	public @ResponseBody Ride createRide(@Requestbody Ride ride) {
+		return null;
+	}
+```
